@@ -9,6 +9,7 @@ import java.util.Arrays;
 public class Main {
     public static void main(String[] args) {
         int[] response = TwoSumProblem.getResultOfTwoSumProblemBruteForce(new int[]{1, 2, 4, 6, 7, 8, 4, 3}, 4);
+//        int[] response = TwoSumProblem.getTwoSumResult(new int[]{1, 2, 4, 6, 7, 8, 4, 3}, 4);
         System.out.println(Arrays.toString(response));
     }
 }
